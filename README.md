@@ -5,9 +5,9 @@ This device consolidates many features and a wide range of protocols and frequen
 
 # Use Cases
 Hardware testing, security research, and education
-- Channel Congestion Mapping, Visualising RSSI/Strength
-- Interact with sub ghz wireless systems
-- BLE Interaction, emulate BLE devices or test proximity/connectivity
+- Channel Congestion Mapping, Visualising RSSI/Strength using both ESP C5 5ghz capability, E01-ML01SP4 2.4 ghz modules and CC1101 sub ghz
+- Interact with sub ghz wireless systems using CC1101 module
+- BLE Interaction, emulate BLE devices or test proximity/connectivity using ESP32 C5
 
 
 # Start Guide:  
