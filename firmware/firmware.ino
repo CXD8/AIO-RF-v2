@@ -1,10 +1,6 @@
 #include <Arduino.h>
 #include <SPI.h>
 
-// ============================================================
-// ESPC5-32E custom board pinout
-// ============================================================
-
 // Shared SPI bus
 static const int PIN_SPI_SCK  = 6;
 static const int PIN_SPI_MOSI = 7;
