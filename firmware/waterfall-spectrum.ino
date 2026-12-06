@@ -2,7 +2,7 @@
 #include <SPI.h>
 #include <stdio.h>
 
-// ESPC5-32E custom board pinout
+// ESPC5-32E
 
 static const int PIN_SPI_SCK  = 6;
 static const int PIN_SPI_MOSI = 7;
