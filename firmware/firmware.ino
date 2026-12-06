@@ -22,7 +22,7 @@ static const int PIN_NRF1_CSN = 10;
 static const int PIN_NRF1_IRQ = 5;
 
 // NRF2
-// GPIO11/12 are also UART0 TX/RX. Keep your 0R links open for UART flashing.
+// GPIO11/12 are also UART0 TX/RX. Keep 0R links open for UART flashing.
 static const int PIN_NRF2_CE  = 11;
 static const int PIN_NRF2_IRQ = 12;
 static const int PIN_NRF2_CSN = 25;
